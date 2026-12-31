@@ -1,26 +1,9 @@
-# Retail Store Website (pharmacy-style)
+# Sehat Bazaar Pharmacy — Retail Store Website Demo (Queue #13)
 
-**Portfolio Build Queue #13 — Multi-Talented Services (MTS)**
-Owner of the queue: AICOS-116 (Portfolio Curator) · Repo & hosting: AICOS-114 (GitHub, Hosting & Deployment)
+Fictional pharmacy-style retail catalogue demo built by MTS for BalanceBit Solutions. DEMO data only.
+Local note: the GitHub repo's seeded README (queue brief) is intentionally not overwritten by pushes; this file is the build's local readme.
 
-- **Industry / type:** Retail — catalogue-style site, store info, WhatsApp enquiry
-- **Design system:** Clean Local (house systems owned by AICOS-112)
-- **Key integrations (demo data):** Catalogue pages, WhatsApp enquiry, Google Maps, reviews
-- **Built by:** AICOS-105 (Business Website Builds)
-- **Pricing v3 mapping:** Business tier
-
-**Status: BUILT — 2026-11-21 · Visual Quality Scorecard 91/100 (evidence bar; see repo files for the verdict)**
-
-Rules for this repo: one repo per portfolio asset · hosted preview link (Netlify default) once built · this asset is a **DEMO** and is labelled DEMO wherever it is shown · integrations pre-wired with demo data only · QA pass by AICOS-115 before it is shown to any prospect.
-
----
-
-## Preview — Full-Page Screenshots
-
-**Desktop — full page:**
-
-![Homepage — desktop full page](screenshots/index-desktop.png)
-
-**Phone — full page:**
-
-![Homepage — phone full page](screenshots/index-phone.png)
+- 6 pages: index · catalogue · product (dynamic) · reserve · reservations · store
+- 18 fictional products, 5 categories, one logic-owned stock counter; reserve-for-pickup with pay-at-pickup (no payment taken)
+- Honest integrations: WhatsApp enquiry (firing logged locally), static map placeholder (no embed), fictional reviews labelled demo
+- Evidence: tests-output.log (141 PASS / 0 FAIL) · screenshots/ (68 captures) · Scorecard-Verdict.md (91/100) · Signoff-Pack.md · Performance-Pack.md · BUILD-NOTES.md
